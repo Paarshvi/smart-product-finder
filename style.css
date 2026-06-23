@@ -1,0 +1,31 @@
+#product-list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap : 40px;
+}
+.product-card{
+    background-color:rgb(247, 161, 204);
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 2px 8px;
+}
+h1{
+    font-style: italic;
+}
+.product-card img{
+    width: 100%;
+}
+.price{
+    font-weight: 200;
+    color : yellow;
+}
+.rating {
+  color: rgb(43, 0, 255);
+}
+.category {
+  background: #7fc5dc;
+  color : black;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 13px;
+}
